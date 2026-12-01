@@ -1,0 +1,225 @@
+--------- beginning of main
+08-24 12:57:25.064 11719 11719 I mi.loader:black: Using generational CollectorTypeCC GC.
+08-24 12:57:25.083 11719 11719 E mi.loader:black: BBinder_init Processname  com.bgmi.loader:black  
+08-24 12:57:25.083 11719 11719 E mi.loader:black: BBinder_init hasGetProcessName  com.bgmi.loader:black
+08-24 12:57:25.568 11719 11719 W mi.loader:black: This dex file is invalid and will be rejected in the future. Error is: Constructor 1(Lamimo/dcc/DccApplication;.<init>) must not be abstract or native
+08-24 12:57:25.577 11719 11719 I mi.loader:black: AssetManager2(0xb4000073c1723fd8) locale list changing from [] to [en-US]
+08-24 12:57:25.581 11719 11719 W Bundle  : Key enable expected ArrayList<java.lang.String> but value was of a different type.  The default value <null> was returned.
+08-24 12:57:25.583 11719 11719 W Bundle  : Attempt to cast generated internal exception:
+08-24 12:57:25.583 11719 11719 W Bundle  : java.lang.ClassCastException: Cannot cast java.lang.Boolean to java.util.ArrayList
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at java.lang.Class.cast(Class.java:4186)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.BaseBundle.getValueAt(BaseBundle.java:439)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.BaseBundle.getValue(BaseBundle.java:401)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.BaseBundle.getArrayList(BaseBundle.java:1569)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.BaseBundle.getStringArrayList(BaseBundle.java:1599)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.Bundle.getStringArrayList(Bundle.java:1385)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at com.vivo.vspa.VspaManager.parseBundles(VspaManager.java:205)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at com.vivo.vspa.VspaManager.initialize(VspaManager.java:109)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.app.VivoActivityThreadImpl.initialize(VivoActivityThreadImpl.java:142)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8860)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3086)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.Handler.dispatchMessage(Handler.java:114)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.Looper.loopOnce(Looper.java:266)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.os.Looper.loop(Looper.java:361)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+08-24 12:57:25.583 11719 11719 W Bundle  : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+08-24 12:57:25.622 11745 11745 W libprocessgroup: JoinCgroup: controller schedtune is not found
+08-24 12:57:25.624 11745 11745 W libprocessgroup: JoinCgroup: controller schedtune is not found
+08-24 12:57:25.624 11745 11745 W libprocessgroup: JoinCgroup: controller schedtune is not found
+08-24 12:57:25.624 11745 11745 W libprocessgroup: JoinCgroup: controller schedtune is not found
+08-24 12:57:25.624 11745 11745 W libprocessgroup: JoinCgroup: controller schedtune is not found
+08-24 12:57:25.645 11719 11719 D nativeloader: Load /data/app/~~WwafdOGvQL-UBoK_3yuv1Q==/com.bgmi.loader-h_hGZ5GD5AB1sM_EmoPIIg==/lib/arm64/libstub.so using class loader ns clns-9 (caller=/data/app/~~WwafdOGvQL-UBoK_3yuv1Q==/com.bgmi.loader-h_hGZ5GD5AB1sM_EmoPIIg==/base.apk!classes3.dex): ok
+08-24 12:57:25.656 11719 11719 D nativeloader: Load /data/app/~~WwafdOGvQL-UBoK_3yuv1Q==/com.bgmi.loader-h_hGZ5GD5AB1sM_EmoPIIg==/lib/arm64/libfraction.so using class loader ns clns-9 (caller=/data/app/~~WwafdOGvQL-UBoK_3yuv1Q==/com.bgmi.loader-h_hGZ5GD5AB1sM_EmoPIIg==/base.apk!classes2.dex): ok
+08-24 12:57:25.668 11719 11719 D nativeloader: Load /data/app/~~WwafdOGvQL-UBoK_3yuv1Q==/com.bgmi.loader-h_hGZ5GD5AB1sM_EmoPIIg==/lib/arm64/libZBOXCORE.so using class loader ns clns-9 (caller=/data/app/~~WwafdOGvQL-UBoK_3yuv1Q==/com.bgmi.loader-h_hGZ5GD5AB1sM_EmoPIIg==/base.apk): ok
+08-24 12:57:25.680 11719 11719 I mi.loader:black: hiddenapi: Accessing hidden method Ldalvik/system/VMRuntime;->getRuntime()Ldalvik/system/VMRuntime; (runtime_flags=CorePlatformApi, domain=core-platform, api=unsupported,core-platform-api) from Lme/weishu/reflection/BootstrapClass; (domain=app, TargetSdkVersion=36) using reflection: allowed
+08-24 12:57:25.680 11719 11719 E mi.loader:black: hiddenapi: Accessing hidden method Ldalvik/system/VMRuntime;->setHiddenApiExemptions([Ljava/lang/String;)V (runtime_flags=CorePlatformApi, domain=core-platform, api=blocked,core-platform-api) from Lme/weishu/reflection/BootstrapClass; (domain=app, TargetSdkVersion=36) using reflection: denied
+08-24 12:57:25.688 11719 11719 W BootstrapClass: reflect bootstrap failed:
+08-24 12:57:25.688 11719 11719 W BootstrapClass: java.lang.reflect.InvocationTargetException
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at me.weishu.reflection.BootstrapClass.<clinit>(BootstrapClass.java:29)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at me.weishu.reflection.Reflection.unseal(Reflection.java:35)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at com.zcore.ZCoreCore.doAttachBaseContext(Native Method)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at com.vip.loader.BoxApplication.attachBaseContext(Native Method)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.Application.attach(Application.java:386)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1362)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1524)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1456)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8990)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3086)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.os.Handler.dispatchMessage(Handler.java:114)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.os.Looper.loopOnce(Looper.java:266)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.os.Looper.loop(Looper.java:361)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: Caused by: java.lang.NoSuchMethodException: dalvik.system.VMRuntime.setHiddenApiExemptions [class [Ljava.lang.String;]
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at java.lang.Class.getMethod(Class.java:2942)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	at java.lang.Class.getDeclaredMethod(Class.java:2921)
+08-24 12:57:25.688 11719 11719 W BootstrapClass: 	... 19 more
+08-24 12:57:25.691 11719 11719 W mi.loader:black: Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+08-24 12:57:25.692 11719 11719 W mi.loader:black: hiddenapi: DexFile /data/user/0/com.bgmi.loader/code_cache/1787556445690.dex is in boot class path but is not in a known location
+08-24 12:57:25.697 11719 11719 D ZCoreCore: WebView suffix set to: com.bgmi.loader_black
+08-24 12:57:25.751 11719 11719 D HookManager: Injecting hook: INetworkManagementServiceProxy
+08-24 12:57:25.761 11719 11719 D HookManager: Injecting hook: ICredentialManagerProxy
+08-24 12:57:25.767 11719 11719 D HookManager: Injecting hook: INotificationManagerProxy
+08-24 12:57:25.790 11719 11719 D HookManager: Injecting hook: IDeviceIdentifiersPolicyProxy
+08-24 12:57:25.795 11719 11719 D HookManager: Injecting hook: ISystemUpdateProxy
+08-24 12:57:25.802 11719 11719 E HookManager: Failed to hook: ISystemUpdateProxy
+08-24 12:57:25.802 11719 11719 E HookManager: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.zcore.fake.hook.ClassInvocationStub.injectHook(ClassInvocationStub.java:64)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.injectAll(HookManager.java:187)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.init(HookManager.java:168)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.zcore.ZCoreCore.doAttachBaseContext(Native Method)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.vip.loader.BoxApplication.attachBaseContext(Native Method)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.Application.attach(Application.java:386)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1362)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1524)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1456)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8990)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3086)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.os.Handler.dispatchMessage(Handler.java:114)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.os.Looper.loopOnce(Looper.java:266)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.os.Looper.loop(Looper.java:361)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+08-24 12:57:25.802 11719 11719 E HookManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+08-24 12:57:25.802 11719 11719 D HookManager: Injecting hook: IPersistentDataBlockServiceProxy
+08-24 12:57:25.807 11719 11719 D HookManager: Injecting hook: IAppIntegrityManagerProxy
+08-24 12:57:25.814 11719 11719 E HookManager: Failed to hook: IAppIntegrityManagerProxy
+08-24 12:57:25.814 11719 11719 E HookManager: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.zcore.fake.hook.ClassInvocationStub.injectHook(ClassInvocationStub.java:64)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.injectAll(HookManager.java:187)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.init(HookManager.java:168)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.zcore.ZCoreCore.doAttachBaseContext(Native Method)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.vip.loader.BoxApplication.attachBaseContext(Native Method)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.Application.attach(Application.java:386)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1362)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1524)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1456)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8990)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3086)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.os.Handler.dispatchMessage(Handler.java:114)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.os.Looper.loopOnce(Looper.java:266)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.os.Looper.loop(Looper.java:361)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+08-24 12:57:25.814 11719 11719 E HookManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+08-24 12:57:25.814 11719 11719 D HookManager: Injecting hook: IBackupManagerProxy
+08-24 12:57:25.820 11719 11719 D HookManager: Injecting hook: IGraphicsStatsProxy
+08-24 12:57:25.822 11719 11719 D HookManager: Injecting hook: IActivityTaskManagerProxy
+08-24 12:57:25.830 11719 11719 D HookManager: Injecting hook: IPermissionManagerProxy
+08-24 12:57:25.836 11719 11719 D HookManager: Injecting hook: IVivoPermissionServiceProxy
+08-24 12:57:25.840 11719 11719 D HookManager: Injecting hook: IUserManagerProxy
+08-24 12:57:25.844 11719 11719 D HookManager: Injecting hook: ILauncherAppsProxy
+08-24 12:57:25.847 11719 11719 D HookManager: Injecting hook: IVpnManagerProxy
+08-24 12:57:25.850 11719 11719 D HookManager: Injecting hook: ICrossProfileAppsProxy
+08-24 12:57:25.852 11719 11719 D HookManager: Injecting hook: ContentServiceStub
+08-24 12:57:25.855 11719 11719 D HookManager: Injecting hook: IJobServiceProxy
+08-24 12:57:25.858 11719 11719 D HookManager: Injecting hook: IAutofillManagerProxy
+08-24 12:57:25.860 11719 11719 D HookManager: Injecting hook: IConnectivityManagerProxy
+08-24 12:57:25.863 11719 11719 D HookManager: Injecting hook: IVibratorServiceProxy
+08-24 12:57:25.865 11719 11719 D HookManager: Injecting hook: IDevicePolicyManagerProxy
+08-24 12:57:25.875 11719 11719 D HookManager: Injecting hook: ILocationManagerProxy
+08-24 12:57:25.880 11719 11719 D HookManager: Injecting hook: IPhoneSubInfoProxy
+08-24 12:57:25.882 11719 11719 D HookManager: Injecting hook: IMediaRouterServiceProxy
+08-24 12:57:25.886 11719 11719 D HookManager: Injecting hook: ILocaleManagerProxy
+08-24 12:57:25.887 11719 11719 D HookManager: Injecting hook: ISmsProxy
+08-24 12:57:25.891 11719 11719 D HookManager: Injecting hook: IAccountManagerProxy
+08-24 12:57:25.898 11719 11719 D HookManager: Injecting hook: IAccessibilityManagerProxy
+08-24 12:57:25.902 11719 11719 D HookManager: Injecting hook: IInputMethodManagerProxy
+08-24 12:57:25.903 11719 11719 E HookManager: Failed to hook: IInputMethodManagerProxy
+08-24 12:57:25.903 11719 11719 E HookManager: java.lang.RuntimeException: Not found @BlackClass or @BlackStrClass
+08-24 12:57:25.903 11719 11719 E HookManager: 	at top.niunaijun.blackreflection.BlackReflection.getClassNameByBlackClass(BlackReflection.java:242)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at top.niunaijun.blackreflection.BlackReflection.create(BlackReflection.java:54)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at black.com.android.internal.view.BRIInputMethodManagerStub.get(BRIInputMethodManagerStub.java:12)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.zcore.fake.service.IInputMethodManagerProxy.getWho(IInputMethodManagerProxy.java:35)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.zcore.fake.hook.ClassInvocationStub.injectHook(ClassInvocationStub.java:63)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.injectAll(HookManager.java:187)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.init(HookManager.java:168)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.zcore.ZCoreCore.doAttachBaseContext(Native Method)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.vip.loader.BoxApplication.attachBaseContext(Native Method)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.Application.attach(Application.java:386)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1362)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1524)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1456)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8990)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3086)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.os.Handler.dispatchMessage(Handler.java:114)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.os.Looper.loopOnce(Looper.java:266)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.os.Looper.loop(Looper.java:361)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+08-24 12:57:25.903 11719 11719 E HookManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+08-24 12:57:25.903 11719 11719 D HookManager: Injecting hook: IWindowManagerProxy
+08-24 12:57:25.912 11719 11719 D HookManager: Injecting hook: ITelephonyRegistryProxy
+08-24 12:57:25.916 11719 11719 D HookManager: Injecting hook: AppInstrumentation
+08-24 12:57:25.916 11719 11719 D HookManager: Injecting hook: IMediaSessionManagerProxy
+08-24 12:57:25.919 11719 11719 D HookManager: Injecting hook: IShortcutManagerProxy
+08-24 12:57:25.922 11719 11719 D HookManager: Injecting hook: IActivityClientProxy
+08-24 12:57:25.927 11719 11719 D HookManager: Injecting hook: IStorageStatsManagerProxy
+08-24 12:57:25.931 11719 11719 D HookManager: Injecting hook: IPowerManagerProxy
+08-24 12:57:25.934 11719 11719 D HookManager: Injecting hook: IContextHubServiceProxy
+08-24 12:57:25.937 11719 11719 E HookManager: Failed to hook: IContextHubServiceProxy
+08-24 12:57:25.937 11719 11719 E HookManager: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.zcore.fake.hook.ClassInvocationStub.injectHook(ClassInvocationStub.java:64)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.injectAll(HookManager.java:187)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.zcore.fake.hook.HookManager.init(HookManager.java:168)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.zcore.ZCoreCore.doAttachBaseContext(Native Method)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.vip.loader.BoxApplication.attachBaseContext(Native Method)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.Application.attach(Application.java:386)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1362)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1524)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1456)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8990)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3086)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.os.Handler.dispatchMessage(Handler.java:114)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.os.Looper.loopOnce(Looper.java:266)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.os.Looper.loop(Looper.java:361)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at java.lang.reflect.Method.invoke(Native Method)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+08-24 12:57:25.937 11719 11719 E HookManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+08-24 12:57:25.937 11719 11719 D HookManager: Injecting hook: IPackageManagerProxy
+08-24 12:57:25.949 11719 11719 D HookManager: Injecting hook: IStorageManagerProxy
+08-24 12:57:25.953 11719 11719 D HookManager: Injecting hook: IActivityManagerProxy
+08-24 12:57:25.967 11719 11719 D HookManager: Injecting hook: RestrictionsManagerStub
+08-24 12:57:25.969 11719 11719 D HookManager: Injecting hook: IAudioManagerProxy
+08-24 12:57:25.979 11719 11719 D HookManager: Injecting hook: IAlarmManagerProxy
+08-24 12:57:25.981 11719 11719 D HookManager: Injecting hook: HCallbackProxy
+08-24 12:57:25.985 11719 11719 D HookManager: Injecting hook: OsStub
+08-24 12:57:25.988 11719 11719 D HookManager: Injecting hook: IAppWidgetManagerProxy
+08-24 12:57:25.990 11719 11719 D HookManager: Injecting hook: IAppOpsManagerProxy
+08-24 12:57:25.994 11719 11719 D HookManager: Injecting hook: IFingerprintManagerProxy
+08-24 12:57:26.128 11719 11719 D Settings: loaded Package: com.pubg.imobile
+08-24 12:57:26.131 11719 11719 D BroadcastManager: register: com.pubg.imobile, size: 17
+--------- beginning of system
+08-24 12:57:26.163 11719 11719 D ActivityThread: Loading provider com.bgmi.loader.blackbox.SystemCallProvider: com.zcore.core.system.SystemCallProvider
+08-24 12:57:26.164 11719 11719 D SystemCallProvider: call: VM, Bundle[{_B_|_server_name_=package_manager}]
+08-24 12:57:26.165 11719 11719 D ZCoreCore: getService: package_manager, com.zcore.core.system.pm.BPackageManagerService@cf8f76e
+08-24 12:57:26.171 11719 11733 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+08-24 12:57:26.172 11678 11678 D ZCoreCore: getService: activity_manager, android.os.BinderProxy@a80bd4b
+08-24 12:57:26.173 11719 11739 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=76]
+08-24 12:57:26.174 11678 11678 D ZCoreCore: getService: job_manager, android.os.BinderProxy@57fa328
+08-24 12:57:26.175 11719 11733 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+08-24 12:57:26.176 11678 11678 D ZCoreCore: getService: package_manager, android.os.BinderProxy@3fed841
+08-24 12:57:26.176 11719 11733 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+08-24 12:57:26.177 11678 11678 D ZCoreCore: getService: storage_manager, android.os.BinderProxy@cac11e6
+08-24 12:57:26.178 11719 11739 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=80]
+08-24 12:57:26.179 11678 11678 D ZCoreCore: getService: user_manager, android.os.BinderProxy@9be327
+08-24 12:57:26.180 11719 11733 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+08-24 12:57:26.180 11678 11678 D ZCoreCore: getService: xposed_manager, android.os.BinderProxy@8bfc9d4
+08-24 12:57:26.181 11719 11739 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+08-24 12:57:26.182 11678 11678 D ZCoreCore: getService: account_manager, android.os.BinderProxy@71fb77d
+08-24 12:57:26.182 11719
